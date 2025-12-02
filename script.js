@@ -19,7 +19,7 @@ function enviar() {
         <div class="flex flex-row space-x-1 mt-2">
         <button class="p-2 text-sm cursor-pointer rounded-md bg-neutral-600 hover:bg-neutral-500" onclick="sendButton('refeitorio')">Refeitório</button>
         <button class="p-2 text-sm cursor-pointer rounded-md bg-neutral-600 hover:bg-neutral-500" onclick="window.open('https://baixar-boleto.unincor.br/')">Boleto</button>
-        <button class="p-2 text-sm cursor-pointer rounded-md bg-neutral-600 hover:bg-neutral-500">Eventos</button>
+        <button class="p-2 text-sm cursor-pointer rounded-md bg-neutral-600 hover:bg-neutral-500" onclick="sendButton('eventos')">Eventos</button>
         </div>    
         `;
         break;
@@ -186,4 +186,5 @@ function sendButton(parm) {
   const input = document.getElementById("input");
   input.value = parm;
   enviar();
+
 }
