@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script> <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/dark.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+    <title>E-Buddy</title>
+    <style>
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #2a2a2a;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background-color: #5a5a5a;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #888;
+        }
+    </style>
+</head>
+
+<body class="bg-neutral-800 flex sm:items-center justify-center min-h-[100svh]">
+    <!-- Center -->
+    <div class="flex flex-col items-center justify-center">
+        <h1 id="tittle" class="flex text-white font-bold sm:text-2xl mb-4 mt-8">Como posso te ajudar?</h1>
+        <!-- chat -->
+        <div id="chat"
+            class="hidden fixed sm:relative bottom-40 sm:bottom-0 mt-60 sm:mt-0 flex-col  text-white sm:w-140 w-80 p-3 sm:h-120 h-80 space-y-4 overflow-y-auto">
+            <!-- Mensagem -->
+
+        </div>
+        <!-- CenterInput -->
+        <div
+            class="bg-neutral-700 fixed sm:relative bottom-14 sm:bottom-0 mb-0 flex flex-col rounded-xl sm:w-140 w-80 sm:h-20 p-4">
+            <input onkeyup="verify()" id="input" class="outline-none text-white" placeholder="Mensagem ao E-buddy"
+                type="text" autocomplete="off">
+            <div class="flex justify-end">
+                <button id="send" onclick="enviar()"
+                    class="bg-neutral-600 p-2 rounded-full text-white outline-none"><svg
+                        xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-4">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
